@@ -16,7 +16,6 @@ uploaded to GitHub in one go with "choose your files".
 
 **Add news:** copy one `<li>` line at the top of the News list.
 **Add a paper:** copy one `<li>` block in "Selected publications" and add one line under "Show all papers".
-**Remove the wave figure:** delete the `<figure class="wave">` block in `index.html`.
 
 The CV here is the full CV with the referees' names and e-mail addresses replaced by
 "Available on request", because this copy is public.
