@@ -43,6 +43,7 @@ section { margin-top: 3.75rem; }
 .intro h1, .background { grid-column: 1 / -1; }
 .intro p { margin: 0; }
 .intro p + p, .background { margin-top: .95rem; }
+.bio strong { color: var(--accent); }
 .portrait { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; align-self: center; }
 .contact { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
 .contact a { display: inline-flex; align-items: center; gap: .45rem; }
