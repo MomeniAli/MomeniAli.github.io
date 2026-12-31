@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ali Momeni</title>
+  <meta name="description" content="Postdoctoral researcher at ETH Zurich. I build neural networks that compute with light, radio waves and sound, and AI agents that design physical devices.">
+  <link rel="canonical" href="https://momeniali.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ali Momeni">
+  <meta property="og:description" content="Postdoctoral researcher at ETH Zurich. I build neural networks that compute with light, radio waves and sound, and AI agents that design physical devices.">
+  <meta property="og:url" content="https://momeniali.github.io/">
+  <meta property="og:image" content="https://momeniali.github.io/ali-momeni.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Ali Momeni", "url": "https://momeniali.github.io/", "image": "https://momeniali.github.io/ali-momeni.jpg", "jobTitle": "Postdoctoral Researcher", "affiliation": {"@type": "CollegeOrUniversity", "name": "ETH Zurich"}, "alumniOf": "EPFL", "sameAs": ["https://github.com/MomeniAli", "https://www.linkedin.com/in/ali-momeni-3029b6a3", "https://scholar.google.com/citations?user=uDfj1cEAAAAJ"]}</script>
+</head>
+<body>
+  <main class="page" id="top">
+
+    <header>
+      <div class="intro">
+        <h1>Ali Momeni</h1>
+        <div class="bio">
+          <p>I’m a postdoctoral researcher at <a href="https://ethz.ch/en.html">ETH Zurich</a>, in David Norris’s <a href="http://www.omel.ethz.ch">Optical Materials Engineering Laboratory</a>. I work where physics meets artificial intelligence: I build neural networks that compute with light, radio waves and sound, and AI agents that design physical devices.</p>
+          <p>During my PhD at EPFL with Romain Fleury, I developed a way to train deep physical neural networks <a href="https://doi.org/10.1126/science.adi8474">without backpropagation</a>, directly in hardware (<em>Science</em>, 2023). I was then first author of a 28-author article on <a href="https://doi.org/10.1038/s41586-025-09384-2">how to train such networks at scale</a> (<em>Nature</em>, 2025). My thesis, <a href="https://infoscience.epfl.ch/items/2ad2971d-32c6-43c3-a9e7-694663bc4f4c">Physical Neural Networks with Waves</a>, received EPFL’s EDEE Thesis Distinction.</p>
+          <p>Most recently I co-led <a href="https://physdesignbench.com">PhysDesignBench</a>, a benchmark that tests whether AI agents can carry out real-world physics engineering design. It builds on my time at Sony AI, where I worked on AI for chip design.</p>
+        </div>
+        <img class="portrait" src="ali-momeni.jpg" alt="Portrait of Ali Momeni" width="640" height="640">
+      </div>
+      <ul class="contact">
+        <li><a data-user="amomeni" data-host="ethz.ch" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zm2 2v.4l8 5.6 8-5.6V7zm16 2.8-8 5.6-8-5.6V17h16z"/></svg>Email</a></li>
+        <li><a href="Ali_Momeni_CV.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h9l5 5v15H5zm2 2v16h10V8h-4V4zm2 7h6v2H9zm0 4h6v2H9z"/></svg>CV</a></li>
+        <li><a href="https://scholar.google.com/citations?user=uDfj1cEAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 1 9.5 12 15l8-4v6h2V9.500zM5 13.300V17c0 1.500 3.200 3 7 3s7-1.500 7-3v-3.700l-7 3.500z"/></svg>Google Scholar</a></li>
+        <li><a href="https://github.com/MomeniAli"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.500 6-6 6 6 6 1.500-1.500L5.500 12 10 7.500zm7 0L14 7.500l4.500 4.500-4.500 4.500 1.500 1.500 6-6z"/></svg>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/ali-momeni-3029b6a3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a4.500 4.500 0 1 1 0 9 4.500 4.500 0 0 1 0-9zM3 21c0-4.500 4-7 9-7s9 2.500 9 7z"/></svg>LinkedIn</a></li>
+      </ul>
+      <noscript><p>Email: amomeni [at] ethz.ch</p></noscript>
+
+      <!-- Wave figure: delete this <figure> block to remove it -->
+      <figure class="wave">
+        <canvas id="wave" role="img" aria-label="Simulation of a wave crossing a medium with random scatterers, from input nodes on the left to output nodes on the right"></canvas>
+        <figcaption>
+          <span>Waves crossing a random medium, the physics behind my neural networks. Click to add a pulse.</span>
+          <button type="button" id="wave-send">Send a new input</button>
+        </figcaption>
+      </figure>
+    </header>
+
+    <section id="news">
+      <h2>News</h2>
+      <ul class="rows">
+        <li><time>2026</time><span>I joined <a href="https://ethz.ch/en.html">ETH Zurich</a> as a postdoctoral researcher in the <a href="http://www.omel.ethz.ch">Optical Materials Engineering Laboratory</a>.</span></li>
+        <li><time>Dec 2026</time><span>We released <a href="https://physdesignbench.com">PhysDesignBench</a>, a benchmark of AI agents on real-world physics engineering design, with partners at EPFL, Tübingen and the University of Pennsylvania.</span></li>
+        <li><time>Dec 2026</time><span>The code for our <a href="https://github.com/MomeniAli/Multi-channel-OVM">Multi-channel Optical Vision Model</a> is on GitHub.</span></li>
+        <li><time>Sep 2026</time><span>New preprint: <a href="https://arxiv.org/abs/2609.28045">Photonics-GCCE</a>, a multi-agent framework for autonomous optical design.</span></li>
+      </ul>
+      <details class="older">
+        <summary>Older news</summary>
+        <ul class="rows">
+          <li><time>Jun 2026</time><span><a href="https://doi.org/10.1038/s41467-026-74554-3">Creation of a computational space with model-free metasurface neural network</a> was published in <em>Nature Communications</em>.</span></li>
+          <li><time>Jun 2026</time><span>New preprint: <a href="https://arxiv.org/abs/2606.10253">Multi-channel optical vision model</a>.</span></li>
+          <li><time>Sep 2025</time><span><a href="https://doi.org/10.1038/s41586-025-09384-2">Training of physical neural networks</a> was published in <em>Nature</em>.</span></li>
+          <li><time>2025</time><span>I completed my PhD at EPFL.</span></li>
+          <li><time>Jul 2024</time><span>I started a research internship at Sony AI in Zurich, working on AI for chip design.</span></li>
+          <li><time>Dec 2023</time><span>I presented PhyFF, a physical forward-forward algorithm, at the <strong>NeurIPS</strong> workshop on Machine Learning with New Compute Paradigms.</span></li>
+          <li><time>Nov 2023</time><span><a href="https://doi.org/10.1126/science.adi8474">Backpropagation-free training of deep physical neural networks</a> was published in <em>Science</em>.</span></li>
+          <li><time>May 2022</time><span><a href="https://doi.org/10.1038/s41467-022-30297-5">Electromagnetic wave-based extreme deep learning</a> was published in <em>Nature Communications</em>.</span></li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="publications">
+      <h2>Selected publications</h2>
+      <!-- To add a paper, copy one <li> block and change the image, links and text -->
+      <ul class="papers">
+        <li>
+          <img src="physdesignbench.svg" alt="Sketch of a four-channel ring filter above its spectrum and target windows" loading="lazy" width="432" height="270">
+          <div>
+            <h3><a href="https://arxiv.org/abs/2611.40007">PhysDesignBench: Can AI agents perform real-world physics engineering design?</a></h3>
+            <p class="authors"><b>Ali Momeni</b>, Babak Rahmani, Jiahui Wang, Amir Jafargholi, David Norris, Matthias Bethge, Nader Engheta, Romain Fleury</p>
+            <p class="venue">arXiv preprint, 2026. Equal contribution with Babak Rahmani</p>
+            <p class="links"><a href="https://arxiv.org/abs/2611.40007">Paper</a><a href="https://physdesignbench.com">Website</a><a href="https://github.com/Physics-Automation/physdesignbench">Code</a></p>
+          </div>
+        </li>
+        <li>
+          <img src="optical-vision-model.svg" alt="Sketch of light passing through tiled phase masks to a transformer decoder" loading="lazy" width="432" height="270">
+          <div>
+            <h3><a href="https://arxiv.org/abs/2606.10253">Multi-channel optical vision model</a></h3>
+            <p class="authors"><b>Ali Momeni</b>, Guillaume Noetinger, Tim Tuuva, Romain Fleury</p>
+            <p class="venue">arXiv preprint, 2026</p>
+            <p class="links"><a href="https://arxiv.org/abs/2606.10253">Paper</a><a href="https://github.com/MomeniAli/Multi-channel-OVM">Code</a></p>
+          </div>
+        </li>
+        <li>
+          <img src="metasurface-network.svg" alt="Sketch of cascaded metasurface panels connected by scattered waves" loading="lazy" width="432" height="270">
+          <div>
+            <h3><a href="https://doi.org/10.1038/s41467-026-74554-3">Creation of a computational space with model-free metasurface neural network</a></h3>
+            <p class="authors">Mingfei Song, Chao Qian, Gaoang Wang, Cheng Li, Fang Yuan, <b>Ali Momeni</b>, Romain Fleury, Hongsheng Chen</p>
+            <p class="venue"><em>Nature Communications</em>, 2026</p>
+            <p class="links"><a href="https://doi.org/10.1038/s41467-026-74554-3">Paper</a></p>
+          </div>
+        </li>
+        <li>
+          <img src="neuroacoustic.svg" alt="Sketch of a sound wave entering a cavity with scatterers and read out as a class" loading="lazy" width="432" height="270">
+          <div>
+            <h3><a href="https://doi.org/10.1051/aacus/2026101">Neuroacoustic reservoir computing based on tunable nonlinear multiple-scattering</a></h3>
+            <p class="authors"><b>Ali Momeni</b>, Xinxin Guo, Hervé Lissek, Romain Fleury</p>
+            <p class="venue"><em>Acta Acustica</em>, 2026</p>
+            <p class="links"><a href="https://doi.org/10.1051/aacus/2026101">Paper</a><a href="https://arxiv.org/abs/2304.08380">arXiv</a></p>
+          </div>
+        </li>
+        <li>
+          <img src="training-pnns.jpg" alt="Figure comparing methods for training physical neural networks" loading="lazy" width="432" height="270">
+          <div>
+            <h3><a href="https://doi.org/10.1038/s41586-025-09384-2">Training of physical neural networks</a></h3>
+            <p class="authors"><b>Ali Momeni</b>, Babak Rahmani, Benjamin Scellier, Logan G. Wright<span id="rest-momeni2025training" hidden>, Peter L. McMahon, Clara C. Wanjura, Yuhang Li, Anas Skalli, Natalia G. Berloff, Tatsuhiro Onodera, Ilker Oguz, Francesco Morichetti, Philipp del Hougne, Manuel Le Gallo, Abu Sebastian, Azalia Mirhoseini, Cheng Zhang, Danijela Marković, Daniel Brunner, Christophe Moser, Sylvain Gigan, Florian Marquardt, Aydogan Ozcan, Julie Grollier, Andrea J. Liu, Demetri Psaltis, Andrea Alù, Romain Fleury</span> <button type="button" data-authors="rest-momeni2025training">and 24 others</button></p>
+            <p class="venue"><em>Nature</em>, 2025. Research highlight in <em>Nature</em></p>
+            <p class="links"><a href="https://doi.org/10.1038/s41586-025-09384-2">Paper</a><a href="https://arxiv.org/abs/2406.03372">arXiv</a></p>
+          </div>
+        </li>
+        <li>
+          <img src="schemato.svg" alt="Sketch of a text netlist converted into a circuit schematic" loading="lazy" width="432" height="270">
+          <div>
+            <h3><a href="https://ieeexplore.ieee.org/abstract/document/11189059">Schemato – An LLM for netlist-to-schematic conversion</a></h3>
+            <p class="authors">Ryoga Matsuo, Stefan Uhlich, Arun Venkitaraman, Andrea Bonetti, Chia-Yu Hsieh, <b>Ali Momeni</b>, Lukas Mauch, Augusto Capone, Eisaku Ohbuchi, Lorenzo Servadei</p>
+            <p class="venue">Symposium on Machine Learning for CAD (MLCAD), 2025</p>
+            <p class="links"><a href="https://ieeexplore.ieee.org/abstract/document/11189059">Paper</a></p>
+          </div>
+        </li>
+        <li>
+          <img src="gradpie.svg" alt="Sketch of a gradient path descending a contour map through local neighbourhoods" loading="lazy" width="432" height="270">
+          <div>
+            <h3><a href="https://arxiv.org/abs/2501.19161">Locality-aware surrogates for gradient-based black-box optimization</a></h3>
+            <p class="authors"><b>Ali Momeni</b>, Stefan Uhlich, Arun Venkitaraman, Chia-Yu Hsieh, Andrea Bonetti, Ryoga Matsuo, Eisaku Ohbuchi, Lorenzo Servadei</p>
+            <p class="venue">arXiv preprint, 2025</p>
+            <p class="links"><a href="https://arxiv.org/abs/2501.19161">Paper</a></p>
+          </div>
+        </li>
+        <li>
+          <img src="phyll.jpg" alt="Figure of the physical local learning scheme with positive and negative data" loading="lazy" width="432" height="270">
+          <div>
+            <h3><a href="https://doi.org/10.1126/science.adi8474">Backpropagation-free training of deep physical neural networks</a></h3>
+            <p class="authors"><b>Ali Momeni</b>, Babak Rahmani, Matthieu Malléjac, Philipp del Hougne, Romain Fleury</p>
+            <p class="venue"><em>Science</em>, 2023. <a href="https://www.science.org/doi/10.1126/science.adn4662">Research highlight</a> in <em>Science</em></p>
+            <p class="links"><a href="https://doi.org/10.1126/science.adi8474">Paper</a><a href="https://arxiv.org/abs/2304.11042">arXiv</a><a href="https://github.com/MomeniAli/PhyLL">Code</a></p>
+          </div>
+        </li>
+        <li>
+          <img src="time-floquet.jpg" alt="Figure of a wave-based learning machine with a time-modulated slab and random scatterers" loading="lazy" width="432" height="270">
+          <div>
+            <h3><a href="https://doi.org/10.1038/s41467-022-30297-5">Electromagnetic wave-based extreme deep learning with nonlinear time-Floquet entanglement</a></h3>
+            <p class="authors"><b>Ali Momeni</b>, Romain Fleury</p>
+            <p class="venue"><em>Nature Communications</em>, 2022. Editors’ Highlight</p>
+            <p class="links"><a href="https://doi.org/10.1038/s41467-022-30297-5">Paper</a><a href="https://arxiv.org/abs/2107.08564">arXiv</a></p>
+          </div>
+        </li>
+      </ul>
+      <details class="all">
+        <summary>Show all 43 papers</summary>
+        <h3>Journal articles</h3>
+        <ol>
+          <li><a href="https://doi.org/10.1038/s41467-026-74554-3">Creation of a computational space with model-free metasurface neural network</a>.<br><span class="authors">Mingfei Song, Chao Qian, Gaoang Wang, Cheng Li, Fang Yuan, <b>Ali Momeni</b>, Romain Fleury, Hongsheng Chen.</span> <em>Nature Communications</em> 17, 7807 (2026).</li>
+          <li><a href="https://doi.org/10.1051/aacus/2026101">Neuroacoustic reservoir computing based on tunable nonlinear multiple-scattering</a>.<br><span class="authors"><b>Ali Momeni</b>, Xinxin Guo, Hervé Lissek, Romain Fleury.</span> <em>Acta Acustica</em> 10, 104 (2026). <a href="https://arxiv.org/abs/2304.08380">arXiv</a></li>
+          <li><a href="https://doi.org/10.1038/s41586-025-09384-2">Training of physical neural networks</a>.<br><span class="authors"><b>Ali Momeni</b>, Babak Rahmani, Benjamin Scellier, Logan G. Wright, Peter L. McMahon, Clara C. Wanjura, Yuhang Li, Anas Skalli, Natalia G. Berloff, Tatsuhiro Onodera, Ilker Oguz, Francesco Morichetti, Philipp del Hougne, Manuel Le Gallo, Abu Sebastian, Azalia Mirhoseini, Cheng Zhang, Danijela Marković, Daniel Brunner, Christophe Moser, Sylvain Gigan, Florian Marquardt, Aydogan Ozcan, Julie Grollier, Andrea J. Liu, Demetri Psaltis, Andrea Alù, Romain Fleury.</span> <em>Nature</em> 645, 53–61 (2025). <a href="https://arxiv.org/abs/2406.03372">arXiv</a></li>
+          <li><a href="https://doi.org/10.1126/science.adi8474">Backpropagation-free training of deep physical neural networks</a>.<br><span class="authors"><b>Ali Momeni</b>, Babak Rahmani, Matthieu Malléjac, Philipp del Hougne, Romain Fleury.</span> <em>Science</em> 382, 1297–1303 (2023).</li>
+          <li><a href="https://doi.org/10.1364/OE.471338">Parallel temporal signal processing enabled by polarization-multiplexed programmable THz metasurfaces</a>.<br><span class="authors">Omid Tahmasebi, Ali Abdolali, Hamid Rajabalipanah, <b>Ali Momeni</b>, Romain Fleury.</span> <em>Optics Express</em> 30, 45221–45232 (2022).</li>
+          <li><a href="https://doi.org/10.1038/s41467-022-30297-5">Electromagnetic wave-based extreme deep learning with nonlinear time-Floquet entanglement</a>.<br><span class="authors"><b>Ali Momeni</b>, Romain Fleury.</span> <em>Nature Communications</em> 13, 2651 (2022). <a href="https://arxiv.org/abs/2107.08564">arXiv</a></li>
+          <li><a href="https://doi.org/10.1515/nanoph-2021-0710">Parallel wave-based analog computing using metagratings</a>.<br><span class="authors">Hamid Rajabalipanah, <b>Ali Momeni</b>, Mahdi Rahmanzadeh, Ali Abdolali, Romain Fleury.</span> <em>Nanophotonics</em> 11, 1561–1571 (2022). <a href="https://arxiv.org/abs/2110.07473">arXiv</a></li>
+          <li><a href="https://doi.org/10.1016/j.carbon.2021.10.001">Switchable and simultaneous spatiotemporal analog computing with computational graphene-based multilayers</a>.<br><span class="authors"><b>Ali Momeni</b>, Kasra Rouhi, Romain Fleury.</span> <em>Carbon</em> 186, 599–611 (2022). <a href="https://arxiv.org/abs/2104.10801">arXiv</a></li>
+          <li><a href="https://doi.org/10.1109/TAP.2021.3078521">Reciprocal metasurfaces for on-axis reflective optical computing</a>.<br><span class="authors"><b>Ali Momeni</b>, Hamid Rajabalipanah, Mahdi Rahmanzadeh, Ali Abdolali, Karim Achouri, Viktar S. Asadchy, Romain Fleury.</span> <em>IEEE Transactions on Antennas and Propagation</em> 69, 7709–7719 (2021).</li>
+          <li><a href="https://doi.org/10.1103/PhysRevApplied.15.044015">Parallel analog computing based on a 2×2 multiple-input multiple-output metasurface processor with asymmetric response</a>.<br><span class="authors">Amirhossein Babaee, <b>Ali Momeni</b>, Ali Abdolali, Romain Fleury.</span> <em>Physical Review Applied</em> 15, 044015 (2021). <a href="https://arxiv.org/abs/2004.02948">arXiv</a></li>
+          <li><a href="https://doi.org/10.1103/PhysRevApplied.15.034010">Asymmetric metal-dielectric metacylinders and their potential applications from engineering scattering patterns to spatial optical signal processing</a>.<br><span class="authors"><b>Ali Momeni</b>, Mahdi Safari, Ali Abdolali, Nazir P. Kherani, Romain Fleury.</span> <em>Physical Review Applied</em> 15, 034010 (2021). <a href="https://arxiv.org/abs/1904.04102">arXiv</a></li>
+          <li>Spatial wave control using a self-biased nonlinear metasurface at microwave frequencies.<br><span class="authors">Mehdi Kiani, <b>Ali Momeni</b>, Majid Tayarani, Can Ding.</span> <em>Optics Express</em> 28, 35128–35142 (2020).</li>
+          <li>Self-biased tri-state power-multiplexed digital metasurface operating at microwave frequencies.<br><span class="authors">Mehdi Kiani, Majid Tayarani, <b>Ali Momeni</b>, Hamid Rajabalipanah, Ali Abdolali.</span> <em>Optics Express</em> 28, 5410–5422 (2020).</li>
+          <li>General analysis of coupled nonuniform transmission lines based on state transition matrix.<br><span class="authors"><b>Ali Momeni</b>, Mohammad Baharian, Ali Abdolali.</span> <em>IEEE Transactions on Electromagnetic Compatibility</em> 62, 2321–2324 (2019).</li>
+          <li>Parallel integro-differential equation solving via multi-channel reciprocal bianisotropic metasurface augmented by normal susceptibilities.<br><span class="authors">Ali Abdolali, <b>Ali Momeni</b>, Hamid Rajabalipanah, Karim Achouri.</span> <em>New Journal of Physics</em> 21, 113048 (2019).</li>
+          <li><a href="https://doi.org/10.1103/PhysRevApplied.11.064042">Generalized optical signal processing based on multioperator metasurfaces synthesized by susceptibility tensors</a>.<br><span class="authors"><b>Ali Momeni</b>, Hamid Rajabalipanah, Ali Abdolali, Karim Achouri.</span> <em>Physical Review Applied</em> 11, 064042 (2019).</li>
+          <li><a href="https://arxiv.org/abs/1901.04063">Asymmetric spatial power dividers using phase–amplitude metasurfaces driven by Huygens principle</a>.<br><span class="authors">Hamid Rajabalipanah, Ali Abdolali, Javad Shabanpour, <b>Ali Momeni</b>, Ahmad Cheldavi.</span> <em>ACS Omega</em> 4, 14340–14352 (2019).</li>
+          <li>An information theory-inspired strategy for design of re-programmable encrypted graphene-based coding metasurfaces at terahertz frequencies.<br><span class="authors"><b>Ali Momeni</b>, Kasra Rouhi, Hamid Rajabalipanah, Ali Abdolali.</span> <em>Scientific Reports</em> 8, 6200 (2018).</li>
+        </ol>
+        <h3>Conference papers</h3>
+        <ol>
+          <li><a href="https://doi.org/10.1109/Metamaterials70235.2026.11718677">Expressivity analysis of multilayer programmable-metasurface physical neural network with structural and encoding non-linearities</a>.<br><span class="authors">Cheima Hammami, Luc Le Magoarou, Christos Monochristou, David González-Ovejero, <b>Ali Momeni</b>, Romain Fleury, Philipp del Hougne.</span> 20th International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials 2026).</li>
+          <li><a href="https://ieeexplore.ieee.org/abstract/document/11189059">Schemato – An LLM for netlist-to-schematic conversion</a>.<br><span class="authors">Ryoga Matsuo, Stefan Uhlich, Arun Venkitaraman, Andrea Bonetti, Chia-Yu Hsieh, <b>Ali Momeni</b>, Lukas Mauch, Augusto Capone, Eisaku Ohbuchi, Lorenzo Servadei.</span> 2025 ACM/IEEE 7th Symposium on Machine Learning for CAD (MLCAD).</li>
+          <li><a href="https://doi.org/10.1109/Metamaterials62190.2024.10703263">Backpropagation-free training of analog AI accelerators</a>.<br><span class="authors"><b>Ali Momeni</b>, Babak Rahmani, Matthieu Malléjac, Philipp del Hougne, Romain Fleury.</span> 18th International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials 2024).</li>
+          <li><a href="https://doi.org/10.46620/ursiatrasc24/colg3976">Wave-based neural networks trained by unsupervised physical local learning</a>.<br><span class="authors"><b>Ali Momeni</b>, Romain Fleury.</span> Proceedings of the 4th URSI Atlantic Radio Science Conference (AT-RASC 2024). Student Paper Competition finalist.</li>
+          <li>PhyFF: Physical forward forward algorithm for in-hardware training and inference.<br><span class="authors"><b>Ali Momeni</b>, Babak Rahmani, Matthieu Malléjac, Philipp del Hougne, Romain Fleury.</span> NeurIPS 2023 Workshop on Machine Learning with New Compute Paradigms (MLNCP).</li>
+          <li>Waves for AI: From ELM and RC to deep neural networks.<br><span class="authors"><b>Ali Momeni</b>, Romain Fleury.</span> Photonics &amp; Electromagnetics Research Symposium (PIERS 2023), Prague, Czech Republic.</li>
+          <li><a href="https://doi.org/10.1109/Metamaterials54993.2022.9920861">Learning to compute with sound in nonlinear disordered cavities</a>.<br><span class="authors"><b>Ali Momeni</b>, Xinxin Guo, Hervé Lissek, Romain Fleury.</span> 16th International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials 2022), Siena, Italy.</li>
+          <li>Time-modulated computational metasurfaces.<br><span class="authors"><b>Ali Momeni</b>, Mohammad Mahdi Asgari, Romain Fleury.</span> URSI General Assembly and Scientific Symposium (URSI GASS 2021), Rome, Italy.</li>
+          <li>Nonlinear time-Floquet system for neuromorphic analog computing.<br><span class="authors"><b>Ali Momeni</b>, Romain Fleury.</span> Conference abstract, 2021.</li>
+          <li><a href="https://doi.org/10.1109/Metamaterials49557.2020.9285089">Parallel optical spatial signal processing based on 2×2 MIMO computational metasurface</a>.<br><span class="authors">Amirhossein Babaee, <b>Ali Momeni</b>, Mohammad Moein Moeini, Romain Fleury, Ali Abdolali.</span> 14th International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials 2020).</li>
+          <li>Electric dipole-free meta-cylinders.<br><span class="authors">Mahdi Safari, <b>Ali Momeni</b>, Ali Abdolali, Nazir P. Kherani.</span> 44th International Conference on Infrared, Millimeter, and Terahertz Waves (IRMMW-THz 2019).</li>
+          <li>Detection of epileptic seizures from EEG signals using EM algorithm and frequency analysis.<br><span class="authors"><b>Ali Momeni</b>, Elham Bazregarzadeh, Behrouz Safarinejadian.</span> 1st International Conference on New Research Achievements in Electrical and Computer Engineering, Tehran, Iran, 2016. Best Paper Award.</li>
+          <li>Developing a method with an experimental study for estimating vehicle speed and slip using Kalman filter and fuzzy rules.<br><span class="authors"><b>Ali Momeni</b>, Seyed Reza Moasheri, Hossein Chabok, Arman Kheradmand.</span> Proceedings of the World Congress on Engineering (WCE 2015), Vol. 1.</li>
+          <li>Developing two novel Lagrange-based algorithms for direct calculation of interpolating polynomial coefficients.<br><span class="authors">Seyed Reza Moasheri, <b>Ali Momeni</b>, Seyed Majid Moasheri.</span> Proceedings of the World Congress on Engineering (WCE 2015), Vol. 1.</li>
+          <li>Estimation of vehicle velocity and slip with an experimental study based on fuzzy logic and Kalman filter.<br><span class="authors"><b>Ali Momeni</b>, Seyed Reza Moasheri, Hossein Chabok, Arman Kheradmand.</span> 2nd National Conference on Applied Researches in Electrical, Mechanical and Mechatronics Engineering, 2015.</li>
+        </ol>
+        <h3>Preprints</h3>
+        <ol>
+          <li><a href="https://arxiv.org/abs/2611.40007">PhysDesignBench: Can AI agents perform real-world physics engineering design?</a>.<br><span class="authors"><b>Ali Momeni</b>, Babak Rahmani, Jiahui Wang, Amir Jafargholi, David Norris, Matthias Bethge, Nader Engheta, Romain Fleury.</span> arXiv:2611.40007 (2026).</li>
+          <li><a href="https://arxiv.org/abs/2609.28045">Photonics-GCCE: Group collaborative-competitive evolution multi-agent framework for universal and autonomous optical design</a>.<br><span class="authors">Weijie Xu, Ming Wang, Ruicheng Ma, Zeyong Wei, Di Zhang, Jian Chen, Zining Wang, Sijun Hu, Linyuan Dou, Haoyu Li, Haigang Liang, Yijie Luo, Shuqiao Li, Qinghua Song, Huihui Zhu, Hongfei Jiao, Chao Liu, <b>Ali Momeni</b>, Zhanshan Wang, Yuzhi Shi, Romain Fleury, Cheng-Wei Qiu, Xinbin Cheng.</span> arXiv:2609.28045 (2026).</li>
+          <li><a href="https://arxiv.org/abs/2609.19981">High-capacity computing with self-rectification nonlinear optical neural processor</a>.<br><span class="authors">Ruicheng Ma, Siyu Dong, Yuzhi Shi, Yuchen Zhu, Hong Luo, Qiang Fu, Hadi Amata, Wolfgang Heidrich, Xiong Dun, Hongfei Jiao, Hui Zhang, Qinghua Song, Zeyong Wei, Zhanshan Wang, <b>Ali Momeni</b>, Romain Fleury, Xinbin Cheng.</span> arXiv:2609.19981 (2026).</li>
+          <li><a href="https://arxiv.org/abs/2606.10253">Multi-channel optical vision model</a>.<br><span class="authors"><b>Ali Momeni</b>, Guillaume Noetinger, Tim Tuuva, Romain Fleury.</span> arXiv:2606.10253 (2026).</li>
+          <li><a href="https://arxiv.org/abs/2606.07262">Towards engineering material neural networks</a>.<br><span class="authors">Charles de Kergariou, Hortense Le Ferrand, <b>Ali Momeni</b>, Romain Fleury, Kunal Masania, Adam W. Perriman, Fabrizio Scarpa.</span> arXiv:2606.07262 (2026).</li>
+          <li><a href="https://arxiv.org/abs/2603.13602">Expressivity of programmable-metasurface-based physical neural networks: Encoding non-linearity, structural non-linearity, and depth</a>.<br><span class="authors">Cheima Hammami, Luc Le Magoarou, Christos Monochristou, David González-Ovejero, <b>Ali Momeni</b>, Romain Fleury, Philipp del Hougne.</span> arXiv:2603.13602 (2026).</li>
+          <li><a href="https://arxiv.org/abs/2501.19161">Locality-aware surrogates for gradient-based black-box optimization</a>.<br><span class="authors"><b>Ali Momeni</b>, Stefan Uhlich, Arun Venkitaraman, Chia-Yu Hsieh, Andrea Bonetti, Ryoga Matsuo, Eisaku Ohbuchi, Lorenzo Servadei.</span> arXiv:2501.19161 (2025).</li>
+          <li><a href="https://arxiv.org/abs/2411.13890">GraCo – A graph composer for integrated circuits</a>.<br><span class="authors">Stefan Uhlich, Andrea Bonetti, Arun Venkitaraman, <b>Ali Momeni</b>, Ryoga Matsuo, Chia-Yu Hsieh, Eisaku Ohbuchi, Lorenzo Servadei.</span> arXiv:2411.13890 (2024).</li>
+          <li><a href="https://arxiv.org/abs/2210.10237">Near-field optical MIMO communication with polarization-dependent metasurfaces</a>.<br><span class="authors">Shamsi Soleimani, Kasra Rouhi, <b>Ali Momeni</b>.</span> arXiv:2210.10237 (2022).</li>
+          <li><a href="https://arxiv.org/abs/1901.00190">End-to-end performance optimization in hybrid molecular and electromagnetic communications</a>.<br><span class="authors"><b>Ali Momeni</b>, Hamid Khoshfekr Rudsari, Mohammad Reza Javan, Nader Mokari, Eduard A. Jorswieck, Mahdi Orooji.</span> arXiv:1901.00190 (2019).</li>
+        </ol>
+      </details>
+    </section>
+
+    <section id="code">
+      <h2>Code</h2>
+      <dl class="code">
+        <div><dt><a href="https://github.com/Physics-Automation/physdesignbench">PhysDesignBench</a></dt><dd>Benchmark tasks and tools for evaluating AI agents on physics engineering design.</dd></div>
+        <div><dt><a href="https://github.com/MomeniAli/Multi-channel-OVM">Multi-channel-OVM</a></dt><dd>Training a multi-channel optical neural network with camera measurements in the forward pass and a differentiable surrogate for backpropagation.</dd></div>
+        <div><dt><a href="https://github.com/MomeniAli/PhyLL">PhyLL</a></dt><dd>Physical local learning for acoustic, microwave and optical neural networks, with acoustic and microwave data from the <em>Science</em> paper’s experiments.</dd></div>
+      </dl>
+    </section>
+
+    <section id="talks">
+      <h2>Talks</h2>
+      <ul class="rows">
+        <li><time>2025</time><span>Schemato: an LLM for netlist-to-schematic conversion <span class="where">(DAC, San Francisco)</span></span></li>
+        <li><time>2024</time><span>Backpropagation-free training of analog AI accelerators <span class="where">(Metamaterials 2024, Greece)</span></span></li>
+        <li><time>2024</time><span>Training of analog AI accelerators <span class="where">(URSI AT-RASC, Spain)</span></span></li>
+        <li><time>2024</time><span>Training of deep optical neural networks with forward-only passes <span class="where">(SPIE, California)</span></span></li>
+        <li><time>2023</time><span>PhyFF: physical forward-forward algorithm <span class="where">(NeurIPS MLNCP workshop, New Orleans)</span></span></li>
+        <li><time>2023</time><span>Waves for AI: from ELM and RC to deep neural networks <span class="where">(PIERS, Prague)</span></span></li>
+        <li><time>2022</time><span>Deep physical neural networks <span class="where">(EcoCloud, Lausanne)</span></span></li>
+        <li><time>2022</time><span>Learning to compute with sound in nonlinear disordered cavities <span class="where">(Metamaterials 2022, Siena)</span></span></li>
+        <li><time>2021</time><span>Time-modulated computational metasurfaces <span class="where">(URSI GASS, Rome)</span></span></li>
+      </ul>
+    </section>
+
+    <section id="awards">
+      <h2>Grants and awards</h2>
+      <ul class="rows">
+        <li><time>2026</time><span>Hasler Foundation grant (50K CHF) for AgenticEM, agentic AI for electromagnetic component design</span></li>
+        <li><time>2026</time><span>EPFL Enable grant (30K CHF) for a <a href="https://www.epfl.ch/research/technology-transfer/commercialize/lumionic-photonic-ai-chip">photonic AI chip</a></span></li>
+        <li><time>2025</time><span><a href="https://www.epfl.ch/education/phd/edee-electrical-engineering/edee-awards-laureates/">EDEE Thesis Distinction</a>, EPFL</span></li>
+        <li><time>2024</time><span>Student Paper Competition finalist, URSI AT-RASC</span></li>
+        <li><time>2022</time><span>Best Poster Award, EcoCloud Annual Event, EPFL</span></li>
+        <li><time>2018</time><span>Student Award, Iran’s National Elites Foundation</span></li>
+        <li><time>2016</time><span>Best Paper Award, 1st International Conference on New Research Achievements in Electrical and Computer Engineering</span></li>
+        <li><time>2010</time><span>First place, SAMPAD National Inventions Competition, Iran</span></li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>© 2026 Ali Momeni</span>
+      <a href="#top">Back to top</a>
+    </footer>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>
