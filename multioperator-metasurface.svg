@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Two optical operations on one metasurface</title>
+  <desc id="desc">A circularly polarized Gaussian beam strikes a metasurface at 45 degrees. The reflected TM field is proportional to the spatial derivative of the input and the transmitted TE field to its integral. Curves illustrate ideal field profiles with independent vertical scales. Based on Fig. 4 of Momeni et al., Physical Review Applied 11, 064042 (2019).</desc>
+  <defs>
+    <style>
+      text { font: bold 49px "Helvetica Neue", Arial, sans-serif; text-anchor: middle; letter-spacing: -1px }
+    </style>
+    <linearGradient id="glass" x1="0" y1="0" x2=".96" y2=".66">
+      <stop stop-color="#d7f7fa"/><stop offset=".4" stop-color="#9cdae9"/>
+      <stop offset=".7" stop-color="#5ea9cd"/><stop offset="1" stop-color="#276098"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#608cc1"/><stop offset=".35" stop-color="#184781"/><stop offset="1" stop-color="#102653"/>
+    </linearGradient>
+    <linearGradient id="post">
+      <stop stop-color="#103266"/><stop offset=".17" stop-color="#216396"/>
+      <stop offset=".42" stop-color="#4bbacf"/><stop offset=".62" stop-color="#216698"/>
+      <stop offset="1" stop-color="#17294d"/>
+    </linearGradient>
+    <linearGradient id="input" x2="0" y2="1">
+      <stop stop-color="#a1bfff" stop-opacity="0"/><stop offset=".32" stop-color="#73b1fe" stop-opacity=".45"/>
+      <stop offset=".5" stop-color="#395ef6" stop-opacity=".68"/><stop offset=".68" stop-color="#9a9dff" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#b9aeff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="reflected" x2="0" y2="1">
+      <stop stop-color="#ed5779" stop-opacity="0"/><stop offset=".15" stop-color="#f98a95" stop-opacity=".68"/>
+      <stop offset=".28" stop-color="#e22153"/><stop offset=".41" stop-color="#fb6f89" stop-opacity=".7"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".8"/><stop offset=".59" stop-color="#fb6f89" stop-opacity=".7"/>
+      <stop offset=".72" stop-color="#e22153"/><stop offset=".85" stop-color="#f98a95" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#ed5779" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="transmitted" x2="0" y2="1">
+      <stop stop-color="#2dedbd" stop-opacity="0"/><stop offset=".24" stop-color="#6ae9ca" stop-opacity=".6"/>
+      <stop offset=".55" stop-color="#02beaf" stop-opacity=".83"/><stop offset=".7" stop-color="#038d90"/>
+      <stop offset="1" stop-color="#49d8df" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="spot">
+      <stop stop-color="white"/><stop offset=".11" stop-color="#fff"/><stop offset=".33" stop-color="#fff6d2" stop-opacity=".94"/>
+      <stop offset=".64" stop-color="#baf6ff" stop-opacity=".54"/><stop offset="1" stop-color="#d5e8ff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="post3d">
+      <ellipse cy="3" rx="22" ry="10" fill="#081f47" opacity=".32"/>
+      <path d="M-19 -14v14a19 8.6 0 0 0 38 0v-14Z" fill="url(#post)"/>
+      <ellipse cy="-14" rx="19" ry="8.6" fill="url(#glass)" stroke="#c8f9ff" stroke-width="2.3"/>
+    </g>
+    <g id="row">
+      <use xlink:href="#post3d" x="0"/>
+      <use xlink:href="#post3d" x="54"/>
+      <use xlink:href="#post3d" x="108"/>
+      <use xlink:href="#post3d" x="162"/>
+      <use xlink:href="#post3d" x="216"/>
+      <use xlink:href="#post3d" x="270"/>
+      <use xlink:href="#post3d" x="324"/>
+      <use xlink:href="#post3d" x="378"/>
+      <use xlink:href="#post3d" x="432"/>
+      <use xlink:href="#post3d" x="486"/>
+      <use xlink:href="#post3d" x="540"/>
+      <use xlink:href="#post3d" x="594"/>
+      <use xlink:href="#post3d" x="648"/>
+      <use xlink:href="#post3d" x="702"/>
+    </g>
+    <g id="transmission" transform="translate(600 363) rotate(45)">
+      <path d="M0 -36L349 -92V86L0 36Z" fill="url(#transmitted)"/>
+      <path d="M0 0H339" stroke="white" opacity=".88" stroke-width="6"/>
+      <path d="M307 -28L380 0 307 28 320 0Z" fill="#006d76"/>
+    </g>
+    <clipPath id="plate">
+      <path d="M360 259H1116L824 467H68Z"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="750" fill="white"/>
+  <use xlink:href="#transmission"/>
+  <!-- A schematic array of identical subwavelength elements. -->
+  <path d="M68 467H824V492H68Z" fill="url(#edge)"/>
+  <path d="M824 467L1116 259V284L824 492Z" fill="#113563"/>
+  <path d="M360 259H1116L824 467H68Z" fill="url(#glass)" stroke="#3f87ac" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M69 467H824L1116 259" fill="none" stroke="#96dfec" stroke-width="6"/>
+  <use xlink:href="#row" x="368" y="272"/>
+  <use xlink:href="#row" x="331.5" y="298"/>
+  <use xlink:href="#row" x="295" y="324"/>
+  <use xlink:href="#row" x="258.5" y="350"/>
+  <use xlink:href="#row" x="222" y="376"/>
+  <use xlink:href="#row" x="185.5" y="402"/>
+  <use xlink:href="#row" x="149" y="428"/>
+  <use xlink:href="#row" x="112.5" y="454"/>
+  <g clip-path="url(#plate)"><use xlink:href="#transmission" opacity=".64"/></g>
+  <!-- Reflected TM beam with a dark central node. -->
+  <g transform="translate(600 363) rotate(-45)">
+    <path d="M0 -49L350 -75V75L0 49Z" fill="url(#reflected)"/>
+    <path d="M55 -22L347 -32M55 22L347 32" fill="none" stroke="#bf1445" stroke-width="5"/>
+    <path d="M314 -27L386 0 314 27 326 0Z" fill="#ad1038"/>
+  </g>
+  <!-- Circular polarization shown by a rotating electric field. -->
+  <g transform="translate(329 92) rotate(45)">
+    <rect x="0" y="-71" width="380" height="142" fill="url(#input)"/>
+    <path d="M-34 0H351" stroke="#323f92" stroke-width="6"/>
+    <g fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke="#3468d7" opacity=".36" d="M0 0L0 -50M7.8 0L-2.61 -45.05M15.6 0L-3.16 -31.17M23.4 0L0 -11.13M31.2 0L7.8 11.13M39 0L20.24 31.17M46.8 0L36.39 45.05M54.6 0L54.6 50M62.4 0L72.81 45.05M70.2 0L88.96 31.17M78 0L101.4 11.13M85.8 0L109.2 -11.13M93.6 0L112.36 -31.17M101.4 0L111.81 -45.05M109.2 0L109.2 -50"/>
+      <path stroke="#1b92dd" stroke-width="10" d="M0 -50L-1.44 -48.75L-2.61 -45.05L-3.26 -39.09L-3.16 -31.17L-2.12 -21.69L0 -11.13L3.3 0L7.8 11.13L13.48 21.69L20.24 31.17L27.94 39.09L36.39 45.05L45.36 48.75L54.6 50"/>
+      <path stroke="#6344bd" stroke-width="10" d="M54.6 50L63.84 48.75L72.81 45.05L81.26 39.09L88.96 31.17L95.72 21.69L101.4 11.13L105.9 0L109.2 -11.13L111.32 -21.69L112.36 -31.17L112.46 -39.09L111.81 -45.05L110.64 -48.75L109.2 -50"/>
+      <path stroke="#3468d7" opacity=".36" d="M109.2 0L109.2 -50M117 0L106.59 -45.05M124.8 0L106.04 -31.17M132.6 0L109.2 -11.13M140.4 0L117 11.13M148.2 0L129.44 31.17M156 0L145.59 45.05M163.8 0L163.8 50M171.6 0L182.01 45.05M179.4 0L198.16 31.17M187.2 0L210.6 11.13M195 0L218.4 -11.13M202.8 0L221.56 -31.17M210.6 0L221.01 -45.05M218.4 0L218.4 -50"/>
+      <path stroke="#1b92dd" stroke-width="10" d="M109.2 -50L107.76 -48.75L106.59 -45.05L105.94 -39.09L106.04 -31.17L107.08 -21.69L109.2 -11.13L112.5 0L117 11.13L122.68 21.69L129.44 31.17L137.14 39.09L145.59 45.05L154.56 48.75L163.8 50"/>
+      <path stroke="#6344bd" stroke-width="10" d="M163.8 50L173.04 48.75L182.01 45.05L190.46 39.09L198.16 31.17L204.92 21.69L210.6 11.13L215.1 0L218.4 -11.13L220.52 -21.69L221.56 -31.17L221.66 -39.09L221.01 -45.05L219.84 -48.75L218.4 -50"/>
+      <path stroke="#3468d7" opacity=".36" d="M218.4 0L218.4 -50M226.2 0L215.79 -45.05M234 0L215.24 -31.17M241.8 0L218.4 -11.13M249.6 0L226.2 11.13M257.4 0L238.64 31.17M265.2 0L254.79 45.05M273 0L273 50M280.8 0L291.21 45.05M288.6 0L307.36 31.17M296.4 0L319.8 11.13M304.2 0L327.6 -11.13M312 0L330.76 -31.17M319.8 0L330.21 -45.05M327.6 0L327.6 -50"/>
+      <path stroke="#1b92dd" stroke-width="10" d="M218.4 -50L216.96 -48.75L215.79 -45.05L215.14 -39.09L215.24 -31.17L216.28 -21.69L218.4 -11.13L221.7 0L226.2 11.13L231.88 21.69L238.64 31.17L246.34 39.09L254.79 45.05L263.76 48.75L273 50"/>
+      <path stroke="#6344bd" stroke-width="10" d="M273 50L282.24 48.75L291.21 45.05L299.66 39.09L307.36 31.17L314.12 21.69L319.8 11.13L324.3 0L327.6 -11.13L329.72 -21.69L330.76 -31.17L330.86 -39.09L330.21 -45.05L329.04 -48.75L327.6 -50"/>
+    </g>
+    <path d="M317 -21L370 0 317 21 327 0Z" fill="#1b328c"/>
+  </g>
+  <ellipse cx="600" cy="363" rx="115" ry="68" fill="url(#spot)"/>
+  <path d="M227 485V555L264 592" stroke="#304967" stroke-width="5" fill="none"/>
+  <circle cx="227" cy="485" r="10" fill="#142a4c" stroke="white" stroke-width="3"/>
+  <text x="295" y="645" fill="#182e4c">Metasurface</text>
+  <text x="662" y="124" fill="#b80d38">TM</text>
+  <text x="658" y="624" fill="#007e7a">TE</text>
+  <!-- Gaussian field and its two ideal transforms (normalized separately). -->
+  <g transform="translate(26 146)" color="#384ab3">
+    <path d="M-6 0H258" stroke="#94a9bd" stroke-width="4"/>
+    <path fill="currentColor" opacity=".14" d="M0 -0.12 L2.52 -0.15 L5.04 -0.2 L7.56 -0.26 L10.08 -0.34 L12.6 -0.43 L15.12 -0.55 L17.64 -0.7 L20.16 -0.88 L22.68 -1.1 L25.2 -1.38 L27.72 -1.71 L30.24 -2.11 L32.76 -2.59 L35.28 -3.16 L37.8 -3.84 L40.32 -4.64 L42.84 -5.58 L45.36 -6.66 L47.88 -7.92 L50.4 -9.36 L52.92 -11 L55.44 -12.86 L57.96 -14.95 L60.48 -17.28 L63 -19.87 L65.52 -22.72 L68.04 -25.84 L70.56 -29.23 L73.08 -32.89 L75.6 -36.79 L78.12 -40.94 L80.64 -45.3 L83.16 -49.86 L85.68 -54.57 L88.2 -59.41 L90.72 -64.32 L93.24 -69.25 L95.76 -74.16 L98.28 -78.98 L100.8 -83.65 L103.32 -88.12 L105.84 -92.32 L108.36 -96.19 L110.88 -99.67 L113.4 -102.72 L115.92 -105.29 L118.44 -107.32 L120.96 -108.8 L123.48 -109.7 L126 -110 L128.52 -109.7 L131.04 -108.8 L133.56 -107.32 L136.08 -105.29 L138.6 -102.72 L141.12 -99.67 L143.64 -96.19 L146.16 -92.32 L148.68 -88.12 L151.2 -83.65 L153.72 -78.98 L156.24 -74.16 L158.76 -69.25 L161.28 -64.32 L163.8 -59.41 L166.32 -54.57 L168.84 -49.86 L171.36 -45.3 L173.88 -40.94 L176.4 -36.79 L178.92 -32.89 L181.44 -29.23 L183.96 -25.84 L186.48 -22.72 L189 -19.87 L191.52 -17.28 L194.04 -14.95 L196.56 -12.86 L199.08 -11 L201.6 -9.36 L204.12 -7.92 L206.64 -6.66 L209.16 -5.58 L211.68 -4.64 L214.2 -3.84 L216.72 -3.16 L219.24 -2.59 L221.76 -2.11 L224.28 -1.71 L226.8 -1.38 L229.32 -1.1 L231.84 -0.88 L234.36 -0.7 L236.88 -0.55 L239.4 -0.43 L241.92 -0.34 L244.44 -0.26 L246.96 -0.2 L249.48 -0.15 L252 -0.12 V0H0Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" d="M0 -0.12 L2.52 -0.15 L5.04 -0.2 L7.56 -0.26 L10.08 -0.34 L12.6 -0.43 L15.12 -0.55 L17.64 -0.7 L20.16 -0.88 L22.68 -1.1 L25.2 -1.38 L27.72 -1.71 L30.24 -2.11 L32.76 -2.59 L35.28 -3.16 L37.8 -3.84 L40.32 -4.64 L42.84 -5.58 L45.36 -6.66 L47.88 -7.92 L50.4 -9.36 L52.92 -11 L55.44 -12.86 L57.96 -14.95 L60.48 -17.28 L63 -19.87 L65.52 -22.72 L68.04 -25.84 L70.56 -29.23 L73.08 -32.89 L75.6 -36.79 L78.12 -40.94 L80.64 -45.3 L83.16 -49.86 L85.68 -54.57 L88.2 -59.41 L90.72 -64.32 L93.24 -69.25 L95.76 -74.16 L98.28 -78.98 L100.8 -83.65 L103.32 -88.12 L105.84 -92.32 L108.36 -96.19 L110.88 -99.67 L113.4 -102.72 L115.92 -105.29 L118.44 -107.32 L120.96 -108.8 L123.48 -109.7 L126 -110 L128.52 -109.7 L131.04 -108.8 L133.56 -107.32 L136.08 -105.29 L138.6 -102.72 L141.12 -99.67 L143.64 -96.19 L146.16 -92.32 L148.68 -88.12 L151.2 -83.65 L153.72 -78.98 L156.24 -74.16 L158.76 -69.25 L161.28 -64.32 L163.8 -59.41 L166.32 -54.57 L168.84 -49.86 L171.36 -45.3 L173.88 -40.94 L176.4 -36.79 L178.92 -32.89 L181.44 -29.23 L183.96 -25.84 L186.48 -22.72 L189 -19.87 L191.52 -17.28 L194.04 -14.95 L196.56 -12.86 L199.08 -11 L201.6 -9.36 L204.12 -7.92 L206.64 -6.66 L209.16 -5.58 L211.68 -4.64 L214.2 -3.84 L216.72 -3.16 L219.24 -2.59 L221.76 -2.11 L224.28 -1.71 L226.8 -1.38 L229.32 -1.1 L231.84 -0.88 L234.36 -0.7 L236.88 -0.55 L239.4 -0.43 L241.92 -0.34 L244.44 -0.26 L246.96 -0.2 L249.48 -0.15 L252 -0.12"/>
+    <text x="126" y="65" fill="currentColor">Input</text>
+  </g>
+  <g transform="translate(923 99)" color="#bd1742">
+    <path d="M-6 0H258" stroke="#94a9bd" stroke-width="4"/>
+    <path fill="currentColor" opacity=".14" d="M0 -0.42 L2.52 -0.53 L5.04 -0.68 L7.56 -0.87 L10.08 -1.09 L12.6 -1.37 L15.12 -1.71 L17.64 -2.13 L20.16 -2.62 L22.68 -3.21 L25.2 -3.91 L27.72 -4.73 L30.24 -5.69 L32.76 -6.81 L35.28 -8.09 L37.8 -9.55 L40.32 -11.21 L42.84 -13.07 L45.36 -15.14 L47.88 -17.43 L50.4 -19.93 L52.92 -22.64 L55.44 -25.55 L57.96 -28.65 L60.48 -31.89 L63 -35.26 L65.52 -38.71 L68.04 -42.19 L70.56 -45.65 L73.08 -49.02 L75.6 -52.23 L78.12 -55.21 L80.64 -57.88 L83.16 -60.17 L85.68 -61.98 L88.2 -63.26 L90.72 -63.92 L93.24 -63.91 L95.76 -63.17 L98.28 -61.67 L100.8 -59.38 L103.32 -56.3 L105.84 -52.43 L108.36 -47.8 L110.88 -42.45 L113.4 -36.46 L115.92 -29.89 L118.44 -22.85 L120.96 -15.45 L123.48 -7.79 L126 0 L128.52 7.79 L131.04 15.45 L133.56 22.85 L136.08 29.89 L138.6 36.46 L141.12 42.45 L143.64 47.8 L146.16 52.43 L148.68 56.3 L151.2 59.38 L153.72 61.67 L156.24 63.17 L158.76 63.91 L161.28 63.92 L163.8 63.26 L166.32 61.98 L168.84 60.17 L171.36 57.88 L173.88 55.21 L176.4 52.23 L178.92 49.02 L181.44 45.65 L183.96 42.19 L186.48 38.71 L189 35.26 L191.52 31.89 L194.04 28.65 L196.56 25.55 L199.08 22.64 L201.6 19.93 L204.12 17.43 L206.64 15.14 L209.16 13.07 L211.68 11.21 L214.2 9.55 L216.72 8.09 L219.24 6.81 L221.76 5.69 L224.28 4.73 L226.8 3.91 L229.32 3.21 L231.84 2.62 L234.36 2.13 L236.88 1.71 L239.4 1.37 L241.92 1.09 L244.44 0.87 L246.96 0.68 L249.48 0.53 L252 0.42 V0H0Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" d="M0 -0.42 L2.52 -0.53 L5.04 -0.68 L7.56 -0.87 L10.08 -1.09 L12.6 -1.37 L15.12 -1.71 L17.64 -2.13 L20.16 -2.62 L22.68 -3.21 L25.2 -3.91 L27.72 -4.73 L30.24 -5.69 L32.76 -6.81 L35.28 -8.09 L37.8 -9.55 L40.32 -11.21 L42.84 -13.07 L45.36 -15.14 L47.88 -17.43 L50.4 -19.93 L52.92 -22.64 L55.44 -25.55 L57.96 -28.65 L60.48 -31.89 L63 -35.26 L65.52 -38.71 L68.04 -42.19 L70.56 -45.65 L73.08 -49.02 L75.6 -52.23 L78.12 -55.21 L80.64 -57.88 L83.16 -60.17 L85.68 -61.98 L88.2 -63.26 L90.72 -63.92 L93.24 -63.91 L95.76 -63.17 L98.28 -61.67 L100.8 -59.38 L103.32 -56.3 L105.84 -52.43 L108.36 -47.8 L110.88 -42.45 L113.4 -36.46 L115.92 -29.89 L118.44 -22.85 L120.96 -15.45 L123.48 -7.79 L126 0 L128.52 7.79 L131.04 15.45 L133.56 22.85 L136.08 29.89 L138.6 36.46 L141.12 42.45 L143.64 47.8 L146.16 52.43 L148.68 56.3 L151.2 59.38 L153.72 61.67 L156.24 63.17 L158.76 63.91 L161.28 63.92 L163.8 63.26 L166.32 61.98 L168.84 60.17 L171.36 57.88 L173.88 55.21 L176.4 52.23 L178.92 49.02 L181.44 45.65 L183.96 42.19 L186.48 38.71 L189 35.26 L191.52 31.89 L194.04 28.65 L196.56 25.55 L199.08 22.64 L201.6 19.93 L204.12 17.43 L206.64 15.14 L209.16 13.07 L211.68 11.21 L214.2 9.55 L216.72 8.09 L219.24 6.81 L221.76 5.69 L224.28 4.73 L226.8 3.91 L229.32 3.21 L231.84 2.62 L234.36 2.13 L236.88 1.71 L239.4 1.37 L241.92 1.09 L244.44 0.87 L246.96 0.68 L249.48 0.53 L252 0.42"/>
+    <text x="126" y="123" fill="currentColor">Derivative</text>
+  </g>
+  <g transform="translate(923 639)" color="#007f7d">
+    <path d="M-6 0H258" stroke="#94a9bd" stroke-width="4"/>
+    <path fill="currentColor" opacity=".14" d="M0 0 L2.52 -0.01 L5.04 -0.01 L7.56 -0.02 L10.08 -0.03 L12.6 -0.05 L15.12 -0.06 L17.64 -0.08 L20.16 -0.11 L22.68 -0.14 L25.2 -0.18 L27.72 -0.24 L30.24 -0.3 L32.76 -0.38 L35.28 -0.48 L37.8 -0.59 L40.32 -0.73 L42.84 -0.9 L45.36 -1.1 L47.88 -1.34 L50.4 -1.63 L52.92 -1.96 L55.44 -2.35 L57.96 -2.8 L60.48 -3.33 L63 -3.93 L65.52 -4.62 L68.04 -5.4 L70.56 -6.29 L73.08 -7.29 L75.6 -8.4 L78.12 -9.65 L80.64 -11.02 L83.16 -12.53 L85.68 -14.19 L88.2 -15.99 L90.72 -17.94 L93.24 -20.04 L95.76 -22.29 L98.28 -24.68 L100.8 -27.22 L103.32 -29.89 L105.84 -32.69 L108.36 -35.61 L110.88 -38.63 L113.4 -41.75 L115.92 -44.94 L118.44 -48.2 L120.96 -51.49 L123.48 -54.82 L126 -58.16 L128.52 -61.48 L131.04 -64.78 L133.56 -68.04 L136.08 -71.23 L138.6 -74.35 L141.12 -77.37 L143.64 -80.29 L146.16 -83.09 L148.68 -85.76 L151.2 -88.3 L153.72 -90.69 L156.24 -92.94 L158.76 -95.04 L161.28 -96.99 L163.8 -98.79 L166.32 -100.45 L168.84 -101.96 L171.36 -103.33 L173.88 -104.58 L176.4 -105.69 L178.92 -106.69 L181.44 -107.57 L183.96 -108.36 L186.48 -109.05 L189 -109.65 L191.52 -110.17 L194.04 -110.63 L196.56 -111.02 L199.08 -111.35 L201.6 -111.63 L204.12 -111.88 L206.64 -112.08 L209.16 -112.25 L211.68 -112.39 L214.2 -112.5 L216.72 -112.6 L219.24 -112.68 L221.76 -112.74 L224.28 -112.79 L226.8 -112.84 L229.32 -112.87 L231.84 -112.9 L234.36 -112.92 L236.88 -112.93 L239.4 -112.95 L241.92 -112.96 L244.44 -112.96 L246.96 -112.97 L249.48 -112.98 L252 -112.98 V0H0Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" d="M0 0 L2.52 -0.01 L5.04 -0.01 L7.56 -0.02 L10.08 -0.03 L12.6 -0.05 L15.12 -0.06 L17.64 -0.08 L20.16 -0.11 L22.68 -0.14 L25.2 -0.18 L27.72 -0.24 L30.24 -0.3 L32.76 -0.38 L35.28 -0.48 L37.8 -0.59 L40.32 -0.73 L42.84 -0.9 L45.36 -1.1 L47.88 -1.34 L50.4 -1.63 L52.92 -1.96 L55.44 -2.35 L57.96 -2.8 L60.48 -3.33 L63 -3.93 L65.52 -4.62 L68.04 -5.4 L70.56 -6.29 L73.08 -7.29 L75.6 -8.4 L78.12 -9.65 L80.64 -11.02 L83.16 -12.53 L85.68 -14.19 L88.2 -15.99 L90.72 -17.94 L93.24 -20.04 L95.76 -22.29 L98.28 -24.68 L100.8 -27.22 L103.32 -29.89 L105.84 -32.69 L108.36 -35.61 L110.88 -38.63 L113.4 -41.75 L115.92 -44.94 L118.44 -48.2 L120.96 -51.49 L123.48 -54.82 L126 -58.16 L128.52 -61.48 L131.04 -64.78 L133.56 -68.04 L136.08 -71.23 L138.6 -74.35 L141.12 -77.37 L143.64 -80.29 L146.16 -83.09 L148.68 -85.76 L151.2 -88.3 L153.72 -90.69 L156.24 -92.94 L158.76 -95.04 L161.28 -96.99 L163.8 -98.79 L166.32 -100.45 L168.84 -101.96 L171.36 -103.33 L173.88 -104.58 L176.4 -105.69 L178.92 -106.69 L181.44 -107.57 L183.96 -108.36 L186.48 -109.05 L189 -109.65 L191.52 -110.17 L194.04 -110.63 L196.56 -111.02 L199.08 -111.35 L201.6 -111.63 L204.12 -111.88 L206.64 -112.08 L209.16 -112.25 L211.68 -112.39 L214.2 -112.5 L216.72 -112.6 L219.24 -112.68 L221.76 -112.74 L224.28 -112.79 L226.8 -112.84 L229.32 -112.87 L231.84 -112.9 L234.36 -112.92 L236.88 -112.93 L239.4 -112.95 L241.92 -112.96 L244.44 -112.96 L246.96 -112.97 L249.48 -112.98 L252 -112.98"/>
+    <text x="126" y="65" fill="currentColor">Integral</text>
+  </g>
+</svg>

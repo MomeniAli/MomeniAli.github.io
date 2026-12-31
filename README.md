@@ -32,6 +32,7 @@ The CV here is the full CV with the referees' names and e-mail addresses replace
 
 - `schemato-rc.svg` illustrates the netlist and RC band-pass filter from Figure 7 of Matsuo et al., [Schemato](https://arxiv.org/pdf/2411.13899#page=6). The center symbol represents the language model.
 - `phyff.svg` illustrates the two forward passes and local weight update in one layer of [PhyFF](https://openreview.net/pdf?id=aqsFLVg0tY), Momeni et al., NeurIPS workshop (2023).
+- `multioperator-metasurface.svg` is an original schematic of the polarization-selective design in [Figure 4](https://arxiv.org/pdf/1811.02618#page=8) of [Momeni et al., Physical Review Applied 11, 064042 (2019)](https://doi.org/10.1103/PhysRevApplied.11.064042). The curves show ideal, independently scaled field profiles for a Gaussian input, its reflected TM derivative and its transmitted TE integral.
 
 `physdesignbench-scores.jpg` is a December 2026 snapshot of the first chart on
 [PhysDesignBench](https://physdesignbench.com/) with Overall and Mean normalized score selected.
