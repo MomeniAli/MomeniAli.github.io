@@ -65,20 +65,13 @@ details > summary:hover { text-decoration: underline; text-underline-offset: .18
 .papers > li { display: grid; grid-template-columns: 13.5rem minmax(0, 1fr); gap: 0 2rem; align-items: center; padding: 1.5rem 0; border-top: 1px solid var(--rule); }
 .papers > li:first-child { padding-top: .25rem; border-top: 0; }
 .papers img { width: 100%; aspect-ratio: 8 / 5; object-fit: contain; }
+.papers .optical-setup { aspect-ratio: 4 / 3; }
 .papers h3 a { color: var(--ink); }
 .papers h3 a:hover { color: var(--accent); }
 .papers p { margin: .35rem 0 0; }
 .authors { color: var(--muted); font-size: 1rem; line-height: 1.5; }
 .authors b { color: var(--ink); }
-.authors button { padding: 0; border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; }
-.venue em { font-style: italic; }
-.links { display: flex; flex-wrap: wrap; gap: 0 1.1rem; }
-
-.all { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
-.all h3 { margin: 1.75rem 0 .5rem; }
-.all ol { margin: 0; padding: 0; list-style: none; }
-.all ol li { padding: .5rem 0; line-height: 1.5; }
-.all .authors { font-size: inherit; }
+.venue { color: var(--accent); font-weight: 700; }
 
 /* ---------- Code ---------- */
 .code { display: grid; gap: 1.1rem; margin: 0; }
