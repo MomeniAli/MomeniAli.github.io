@@ -22,6 +22,9 @@ The CV here is the full CV with the referees' names and e-mail addresses replace
 
 ## Credits
 
+`physdesignbench-scores.jpg` is a December 2026 snapshot of the first chart on
+[PhysDesignBench](https://physdesignbench.com/) with Overall and Mean normalized score selected.
+
 Figures: `phyll.jpg` is from the PhyLL repository (Science 2023), `training-pnns.jpg` is cropped from
 Fig. 2 of Nature 645, 53 (2025), and `time-floquet.jpg` from Fig. 1 of Nat. Commun. 13, 2651 (2022), CC BY 4.0.
 The SVG thumbnails are schematic drawings made for this site.
