@@ -30,6 +30,9 @@ The CV here is the full CV with the referees' names and e-mail addresses replace
 - `metasurface-network-fig1.webp` is the unmodified [Figure 1](https://www.nature.com/articles/s41467-026-74554-3/figures/1) by Song et al., Nature Communications (2026), [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 - `neuroacoustic-fig2a.jpg` shows the experimental setup cropped from [Figure 2](https://acta-acustica.edpsciences.org/articles/aacus/full_html/2026/01/aacus260100/F2.html) by Momeni et al., Acta Acustica (2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The crop omits the panel label and panel b.
 
+- `schemato-rc.svg` illustrates the netlist and RC band-pass filter from Figure 7 of Matsuo et al., [Schemato](https://arxiv.org/pdf/2411.13899#page=6). The center symbol represents the language model.
+- `phyff.svg` illustrates the two forward passes and local weight update in one layer of [PhyFF](https://openreview.net/pdf?id=aqsFLVg0tY), Momeni et al., NeurIPS workshop (2023).
+
 `physdesignbench-scores.jpg` is a December 2026 snapshot of the first chart on
 [PhysDesignBench](https://physdesignbench.com/) with Overall and Mean normalized score selected.
 

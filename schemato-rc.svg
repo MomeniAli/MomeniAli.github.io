@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Schemato converts a SPICE netlist into an LTspice schematic</title>
+  <desc id="desc">An illustration of the RC band-pass filter in Figure 7 of Matsuo et al., MLCAD 2025. Schemato translates five component descriptions into an .asc file. The source V1 drives C1 and R1 in series. R2 and C2 connect the output to ground in parallel.</desc>
+  <defs>
+    <style>
+      text { font-family: "Helvetica Neue", Arial, sans-serif; fill: #172d46 }
+      .net text { font-family: Menlo, Consolas, monospace; font-size: 33px }
+      .net .id { font-weight: 700 }
+      .source { fill: #7049c4 }
+      .capacitor { fill: #007f84 }
+      .resistor { fill: #bc2345 }
+      .names { font-size: 38px; font-weight: 700; text-anchor: middle }
+      .labels { font-size: 43px; font-weight: 700; text-anchor: middle; letter-spacing: -.8px }
+      .wire { fill: none; stroke: #19314d; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round }
+    </style>
+    <linearGradient id="sheet" x2=".85" y2="1">
+      <stop stop-color="#f8fafd"/><stop offset="1" stop-color="#eaf0f7"/>
+    </linearGradient>
+    <linearGradient id="p1" x1=".1" y1="0" x2=".85" y2="1">
+      <stop stop-color="#9781ef"/><stop offset=".5" stop-color="#6656cf"/><stop offset="1" stop-color="#33297f"/>
+    </linearGradient>
+    <linearGradient id="p2" x1=".1" y1="0" x2=".85" y2="1">
+      <stop stop-color="#78cfff"/><stop offset=".52" stop-color="#3578dd"/><stop offset="1" stop-color="#153675"/>
+    </linearGradient>
+    <linearGradient id="p3" x1="0" y1="0" x2=".82" y2="1">
+      <stop stop-color="#76e4dd"/><stop offset=".44" stop-color="#0fafc3"/><stop offset="1" stop-color="#065689"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0" x2="1">
+      <stop stop-color="#087eac"/><stop offset="1" stop-color="#123d77"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#233779" stop-opacity=".2"/><stop offset="1" stop-color="#233779" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dot" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2.5" fill="#d0dfe8"/>
+    </pattern>
+    <path id="layer" d="M0 181 Q0 167 12 161 L117 108 Q131 101 131 118 V489 Q131 503 119 509 L14 562 Q0 569 0 552 Z"/>
+    <g id="glass">
+      <use xlink:href="#layer" transform="translate(-8 -4)" fill="#153961" opacity=".73"/>
+      <use xlink:href="#layer" stroke="white" stroke-width="3" stroke-opacity=".88"/>
+      <path d="M5 182 Q5 171 16 166 L115 116" stroke="white" stroke-opacity=".56" stroke-width="4" fill="none"/>
+    </g>
+    <g id="pads" fill="white">
+      <circle cy="197" r="8"/><circle cy="267" r="8"/><circle cy="337" r="8"/>
+      <circle cy="407" r="8"/><circle cy="477" r="8"/>
+    </g>
+  </defs>
+  <rect width="1200" height="750" fill="white"/>
+  <!-- Five symbolic SPICE entries in the input order of the RC example. -->
+  <path d="M32 111 H309 L352 154 V533 Q352 554 331 554 H32 Q11 554 11 533 V132 Q11 111 32 111 Z" fill="url(#sheet)" stroke="#c3d2e2" stroke-width="3"/>
+  <path d="M309 111 V142 Q309 154 321 154 H352" fill="#c8d7e8"/>
+  <g class="net">
+    <g transform="translate(0 193)">
+      <text x="31" class="id source">V1</text><text x="94">N001</text><text x="195">0</text><text x="297">V</text>
+    </g>
+    <g transform="translate(0 269)">
+      <text x="31" class="id capacitor">C1</text><text x="94">N002</text><text x="195">N001</text><text x="297">C</text>
+    </g>
+    <g transform="translate(0 345)">
+      <text x="31" class="id resistor">R1</text><text x="94">N002</text><text x="195">Vout</text><text x="297">R</text>
+    </g>
+    <g transform="translate(0 421)">
+      <text x="31" class="id resistor">R2</text><text x="94">Vout</text><text x="195">0</text><text x="297">R</text>
+    </g>
+    <g transform="translate(0 497)">
+      <text x="31" class="id capacitor">C2</text><text x="94">Vout</text><text x="195">0</text><text x="297">C</text>
+    </g>
+  </g>
+  <!-- The panes represent the language model, not electrical connections. -->
+  <ellipse cx="546" cy="566" rx="158" ry="35" fill="url(#shadow)"/>
+  <g fill="none" stroke-width="5" stroke-linecap="round">
+    <path d="M352 183 C390 183 393 224 446 224" stroke="#9068cf"/>
+    <path d="M352 259 C391 259 394 279 446 279" stroke="#0ca2a5"/>
+    <path d="M352 335 H446" stroke="#d13950"/>
+    <path d="M352 411 C391 411 394 391 446 391" stroke="#d13950"/>
+    <path d="M352 487 C390 487 393 446 446 446" stroke="#0ca2a5"/>
+  </g>
+  <g stroke="#fff" stroke-width="3">
+    <circle cx="352" cy="183" r="9" fill="#8056c9"/>
+    <circle cx="352" cy="259" r="9" fill="#039499"/>
+    <circle cx="352" cy="335" r="9" fill="#ca2846"/>
+    <circle cx="352" cy="411" r="9" fill="#ca2846"/>
+    <circle cx="352" cy="487" r="9" fill="#039499"/>
+  </g>
+  <use xlink:href="#glass" x="423" fill="url(#p1)"/>
+  <use xlink:href="#pads" x="450" y="18"/>
+  <use xlink:href="#glass" x="487" fill="url(#p2)"/>
+  <use xlink:href="#pads" x="515" y="18"/>
+  <use xlink:href="#glass" x="551" fill="url(#p3)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".63" stroke-width="3">
+    <path d="M579 215 L650 247 L579 355 L650 387 L579 495 M579 285 L650 177 M579 425 L650 317 M579 215 L650 317 L579 285 L650 387 L579 425 L650 457 L579 355 L650 247"/>
+    <path d="M579 215 L650 177 M579 285 L650 247 M579 355 L650 317 M579 425 L650 387 M579 495 L650 457"/>
+  </g>
+  <use xlink:href="#pads" x="579" y="18"/>
+  <use xlink:href="#pads" x="650" y="-20"/>
+  <path d="M698 328 H727 V312 L755 335 L727 358 V342 H698 Z" fill="url(#arrow)"/>
+  <!-- LTspice layout. N001 is the source terminal, N002 joins C1 and R1. -->
+  <rect x="771" y="92" width="425" height="482" fill="url(#dot)"/>
+  <g class="wire">
+    <path d="M819 298 V226 H870 M895 226 H924 M1012 226 H1130 V361 M1046 226 V329 M819 386 V495 H1130 V389 M1046 423 V522"/>
+    <path d="M1020 522 H1072 M1030 536 H1062 M1040 550 H1052"/>
+    <g stroke="#7049c4">
+      <circle cx="819" cy="342" r="44" fill="#f6f3ff"/>
+      <path d="M807 323 H831 M819 311 V335 M807 361 H831" stroke-width="6"/>
+    </g>
+    <path stroke="#00888c" stroke-width="11" d="M870 193 V259 M895 193 V259 M1102 361 H1158 M1102 389 H1158"/>
+    <path stroke="#c32345" stroke-width="9" d="M924 226 l7 -18 15 36 15 -36 15 36 15 -36 14 36 7 -18 M1046 329 l-18 8 36 15 -36 16 36 16 -36 16 36 15 -18 8"/>
+  </g>
+  <g fill="#19314d">
+    <circle cx="1046" cy="226" r="11"/><circle cx="1046" cy="495" r="11"/>
+  </g>
+  <g class="names">
+    <text x="906" y="355" class="source">V1</text>
+    <text x="880" y="163" class="capacitor">C1</text>
+    <text x="970" y="163" class="resistor">R1</text>
+    <text x="980" y="389" class="resistor">R2</text>
+    <text x="1169" y="327" class="capacitor">C2</text>
+    <text x="1097" y="196">Vout</text>
+  </g>
+  <g class="labels">
+    <text x="181" y="647">SPICE netlist</text>
+    <text x="547" y="647">Schemato</text>
+    <text x="976" y="647">LTspice schematic</text>
+  </g>
+</svg>
